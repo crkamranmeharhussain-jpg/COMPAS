@@ -1,0 +1,6 @@
+{
+  "name": "Project COMPAS",
+  "description": "Educational threat-assessment & DSA prototype with suspect matching, EXIF/GPS analysis, FIR cross-check, OPI risk cards, AI voice assistants (Osman & Kamran) with Self-Learning Mode, OSINT graph, and emergency wipe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

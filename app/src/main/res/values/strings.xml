@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Project COMPAS</string>
+    <string name="prototype_notice">EDUCATIONAL DSA PROTOTYPE — NOT FOR REAL-WORLD LAW ENFORCEMENT, MILITARY, OR LEGAL DECISIONS</string>
+    <string name="opening_briefing_text">Ladies and gentlemen, attention. Project COMPAS is online and initialized. All core data structures, cryptographic hash indices, perceptual image matching engines, FIR cross-check modules, and hash-chained audit logs are ready for operator selection. Please authenticate to proceed or select Osman or Kamran for tactical guidance.</string>
+    <string name="self_learning_notice">Note: Hosted Gemini APIs do not mutate base model weights in real time. Committed memories are injected into the system prompt for immediate recall. Export JSONL for external fine-tuning.</string>
+    <string name="team_group_name">ALPHA</string>
+    <string name="instructor_theory_name">Sir Ameer Mehmood</string>
+    <string name="instructor_theory_role">DSA Theory Instructor</string>
+    <string name="instructor_theory_quote">\"Thank you for guiding us to see beyond syntax—into how hash maps, heaps, graphs, and disciplined complexity analysis transform raw data into clear, structured thinking.\"</string>
+    <string name="instructor_lab_name">Miss Bisma Hameed</string>
+    <string name="instructor_lab_role">DSA Lab Instructor</string>
+    <string name="instructor_lab_quote">\"With patience and sharp practical insight, you turned every abstract algorithm into working code and inspired Team ALPHA to build with rigor, curiosity, and pride.\"</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_intake">Intake</string>
+    <string name="nav_cards">Cards</string>
+    <string name="nav_assist">Assist</string>
+    <string name="nav_security">OSINT</string>
+    <string name="nav_team">Alpha</string>
+</resources>
